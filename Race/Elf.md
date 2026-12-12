@@ -1,0 +1,3 @@
+The ancient race bears a resemblance to humans, yet they possess long, pointed ears, prominent noses, and a tall, slender physique that retains an eternally youthful appearance. They live many times longer than humans, though their rate of reproduction is exceptionally slow.
+Regrettably, they are now extinct—or at least, that is what humanity believes.
+However, rumors persist that the Elves, throughout their long existence, gathered the genetic material of various ancient, now-extinct life forms—a collection they supposedly kept at the heart of their lost city.

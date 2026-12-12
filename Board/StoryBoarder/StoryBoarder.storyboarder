@@ -1,0 +1,24 @@
+{
+  "version": "2.1.0",
+  "aspectRatio": "1.7777777777777777",
+  "fps": 24,
+  "defaultBoardTiming": 2000,
+  "boards": [
+    {
+      "uid": "L4BXR",
+      "url": "board-1-L4BXR.png",
+      "newShot": false,
+      "lastEdited": 1796892472880,
+      "layers": {
+        "reference": {
+          "url": "board-1-L4BXR-reference.png",
+          "opacity": 0.75
+        }
+      },
+      "number": 1,
+      "shot": "1A",
+      "time": 0,
+      "lineMileage": 2486.4178612228925
+    }
+  ]
+}
